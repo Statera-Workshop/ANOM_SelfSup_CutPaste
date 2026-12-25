@@ -1,0 +1,17 @@
+{
+ "name": "unsb_cutpaste",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "AUROC below 0.6",
+ "metric": "AUROC",
+ "value": 0.4623,
+ "chance": 0.5,
+ "first10_loss": 0.11045,
+ "last10_loss": 0.00219,
+ "gpu_h": 0.03,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 07:07",
+ "notes": "CutPaste (Li et al. 2021): CNN classifies normal vs CutPaste-augmented crops (patch 10-25 %% of the area pasted elsewhere), then a Gaussian density on the normal train features; score = Mahalanobis distance; 7433 normal train crops, test 6699 (4848 anomalous); 4000 steps; seed 777"
+}
